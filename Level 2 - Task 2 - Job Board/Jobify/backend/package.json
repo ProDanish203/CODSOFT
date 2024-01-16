@@ -5,8 +5,8 @@
   "main": "server.js",
   "type": "module",
   "scripts": {
-    "start": "node index",
-    "dev": "nodemon index"
+    "start": "node init && node index",
+    "dev": "node init && nodemon index"
   },
   "keywords": [],
   "author": "",
